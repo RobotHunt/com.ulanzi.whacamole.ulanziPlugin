@@ -19,7 +19,7 @@
     "Name": "Whac-A-Mole",
     "Description": "Play Whac-A-Mole on your Ulanzi Deck!",
     "Icon": "assets/icons/icon.png",
-    "Version": "1.2.0",
+    "Version": "1.2.1",
     "Category": "Games",
     "CategoryIcon": "assets/icons/categoryIcon.png",
     "CodePath": "plugin/app.html",
