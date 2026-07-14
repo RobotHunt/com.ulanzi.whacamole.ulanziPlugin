@@ -1,5 +1,7 @@
 # 🎯 Whac-A-Mole – Ulanzi Deck Plugin
 
+[![Available on Ulanzi Community Store](https://raw.githubusercontent.com/narlei/ulanzicommunitystore/main/docs/badges/ulanzi-community-store.svg)](https://ulanzicommunitystore.narlei.com)
+
 Play the classic Whac-A-Mole game right on your Ulanzi Deck!  
 Moles pop up randomly across your buttons — tap them before they disappear to score points.
 
